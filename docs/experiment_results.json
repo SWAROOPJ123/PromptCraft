@@ -1,0 +1,858 @@
+{
+  "load_time": 0.5361310000007506,
+  "device": "cpu",
+  "results": [
+    {
+      "category": "Story Starter",
+      "prompt": "Deep in the misty mountains of Eldoria, an ancient observatory slowly rotated its brass telescope toward an uncharted constellation that had appeared overnight.",
+      "strategy": "Greedy",
+      "params": {
+        "strategy_name": "Greedy",
+        "strategy": "Greedy",
+        "max_new_tokens": 50,
+        "repetition_penalty": 1.0,
+        "random_seed": 42,
+        "num_beams": 5,
+        "no_repeat_ngram_size": 0,
+        "early_stopping": true,
+        "temperature": 0.8,
+        "top_k": 50,
+        "top_p": 0.9
+      },
+      "continuation": "\n\nThe telescope was a small, rectangular telescope with a diameter of about 1.5 meters. It was a small telescope, but it was a small telescope. It was a small telescope. It was a small telescope. It was a small telescope",
+      "tokens_generated": 50,
+      "generation_time_sec": 1.1273,
+      "tok_per_sec": 44.36,
+      "repetition_score_percent": 43.59,
+      "distinct_1": 0.3659,
+      "distinct_2": 0.5,
+      "distinct_3": 0.5641,
+      "repeat_rate_2": 0.5,
+      "repeat_rate_3": 0.4359,
+      "longest_repeated_phrase": "it was a small telescope it was a small telescope it was a small telescope",
+      "longest_repeated_phrase_len": 15,
+      "top_repeated_ngrams": [
+        [
+          "was a small",
+          6
+        ],
+        [
+          "it was a",
+          5
+        ],
+        [
+          "a small telescope",
+          5
+        ],
+        [
+          "small telescope it",
+          3
+        ],
+        [
+          "telescope it was",
+          3
+        ]
+      ],
+      "perplexity": 3.52,
+      "loss": 1.2576
+    },
+    {
+      "category": "Story Starter",
+      "prompt": "Deep in the misty mountains of Eldoria, an ancient observatory slowly rotated its brass telescope toward an uncharted constellation that had appeared overnight.",
+      "strategy": "Beam Search",
+      "params": {
+        "strategy_name": "Beam Search",
+        "strategy": "Beam Search",
+        "max_new_tokens": 50,
+        "repetition_penalty": 1.0,
+        "random_seed": 42,
+        "num_beams": 5,
+        "no_repeat_ngram_size": 0,
+        "early_stopping": true,
+        "temperature": 0.8,
+        "top_k": 50,
+        "top_p": 0.9
+      },
+      "continuation": "\n\n\"This is the first time I've ever seen it,\" he said. \"I've never seen anything like it before.\"\n\nThe observatory was built in the late 19th century by a group of astronomers from the University of California",
+      "tokens_generated": 50,
+      "generation_time_sec": 1.9585,
+      "tok_per_sec": 25.53,
+      "repetition_score_percent": 0.0,
+      "distinct_1": 0.7949,
+      "distinct_2": 0.9737,
+      "distinct_3": 1.0,
+      "repeat_rate_2": 0.0263,
+      "repeat_rate_3": 0.0,
+      "longest_repeated_phrase": "i ve",
+      "longest_repeated_phrase_len": 2,
+      "top_repeated_ngrams": [],
+      "perplexity": 3.32,
+      "loss": 1.1995
+    },
+    {
+      "category": "Story Starter",
+      "prompt": "Deep in the misty mountains of Eldoria, an ancient observatory slowly rotated its brass telescope toward an uncharted constellation that had appeared overnight.",
+      "strategy": "Top-k Sampling",
+      "params": {
+        "strategy_name": "Top-k Sampling",
+        "strategy": "Top-k Sampling",
+        "max_new_tokens": 50,
+        "repetition_penalty": 1.0,
+        "random_seed": 42,
+        "num_beams": 5,
+        "no_repeat_ngram_size": 0,
+        "early_stopping": true,
+        "temperature": 0.8,
+        "top_k": 50,
+        "top_p": 0.9
+      },
+      "continuation": " The faint objects coalesced into a massive cluster, extending from the center like a cloud.\n\n\"There's a great deal of information we don't fully understand,\" she explained. \"It's like when you find a car parked in the middle",
+      "tokens_generated": 50,
+      "generation_time_sec": 1.2034,
+      "tok_per_sec": 41.55,
+      "repetition_score_percent": 0.0,
+      "distinct_1": 0.8293,
+      "distinct_2": 1.0,
+      "distinct_3": 1.0,
+      "repeat_rate_2": 0.0,
+      "repeat_rate_3": 0.0,
+      "longest_repeated_phrase": "",
+      "longest_repeated_phrase_len": 0,
+      "top_repeated_ngrams": [],
+      "perplexity": 10.66,
+      "loss": 2.3662
+    },
+    {
+      "category": "Story Starter",
+      "prompt": "Deep in the misty mountains of Eldoria, an ancient observatory slowly rotated its brass telescope toward an uncharted constellation that had appeared overnight.",
+      "strategy": "Nucleus (Top-p) Sampling",
+      "params": {
+        "strategy_name": "Nucleus (Top-p) Sampling",
+        "strategy": "Nucleus (Top-p) Sampling",
+        "max_new_tokens": 50,
+        "repetition_penalty": 1.0,
+        "random_seed": 42,
+        "num_beams": 5,
+        "no_repeat_ngram_size": 0,
+        "early_stopping": true,
+        "temperature": 0.8,
+        "top_k": 0,
+        "top_p": 0.9
+      },
+      "continuation": " The faint objects coalesced into a massive cluster, extending from the center of the cluster to the bottom. The cluster's spectral signature was determined by the brightness of its faint stars. The cluster had been nearly spherical for some time, but as the stars",
+      "tokens_generated": 50,
+      "generation_time_sec": 1.5313,
+      "tok_per_sec": 32.65,
+      "repetition_score_percent": 0.0,
+      "distinct_1": 0.7111,
+      "distinct_2": 0.9545,
+      "distinct_3": 1.0,
+      "repeat_rate_2": 0.0455,
+      "repeat_rate_3": 0.0,
+      "longest_repeated_phrase": "the cluster",
+      "longest_repeated_phrase_len": 2,
+      "top_repeated_ngrams": [],
+      "perplexity": 11.17,
+      "loss": 2.413
+    },
+    {
+      "category": "Product Description",
+      "prompt": "Introducing the Lumix Prism Lamp: engineered with aerospace-grade anodized aluminum and customizable biometric circadian lighting rhythms for modern workspaces.",
+      "strategy": "Greedy",
+      "params": {
+        "strategy_name": "Greedy",
+        "strategy": "Greedy",
+        "max_new_tokens": 50,
+        "repetition_penalty": 1.0,
+        "random_seed": 42,
+        "num_beams": 5,
+        "no_repeat_ngram_size": 0,
+        "early_stopping": true,
+        "temperature": 0.8,
+        "top_k": 50,
+        "top_p": 0.9
+      },
+      "continuation": "\n\nThe Lumix Prism Lamp is a unique, high-performance, high-performance, high-performance, high-performance, high-performance, high-performance, high-performance, high-performance, high-performance, high-performance",
+      "tokens_generated": 50,
+      "generation_time_sec": 1.1077,
+      "tok_per_sec": 45.14,
+      "repetition_score_percent": 64.0,
+      "distinct_1": 0.3333,
+      "distinct_2": 0.3462,
+      "distinct_3": 0.36,
+      "repeat_rate_2": 0.6538,
+      "repeat_rate_3": 0.64,
+      "longest_repeated_phrase": "high performance high performance high performance high performance high performance high performance high",
+      "longest_repeated_phrase_len": 13,
+      "top_repeated_ngrams": [
+        [
+          "high performance high",
+          9
+        ],
+        [
+          "performance high performance",
+          9
+        ]
+      ],
+      "perplexity": 2.55,
+      "loss": 0.9355
+    },
+    {
+      "category": "Product Description",
+      "prompt": "Introducing the Lumix Prism Lamp: engineered with aerospace-grade anodized aluminum and customizable biometric circadian lighting rhythms for modern workspaces.",
+      "strategy": "Beam Search",
+      "params": {
+        "strategy_name": "Beam Search",
+        "strategy": "Beam Search",
+        "max_new_tokens": 50,
+        "repetition_penalty": 1.0,
+        "random_seed": 42,
+        "num_beams": 5,
+        "no_repeat_ngram_size": 0,
+        "early_stopping": true,
+        "temperature": 0.8,
+        "top_k": 50,
+        "top_p": 0.9
+      },
+      "continuation": "\n\nThe Lumix Prism Lamp: engineered with aerospace-grade anodized aluminum and customizable biometric circadian lighting rhythms for modern workspaces.\n\nThe Lumix Prism Lamp: engineered with aerospace-grade anodized aluminum and customizable biometric",
+      "tokens_generated": 50,
+      "generation_time_sec": 2.0473,
+      "tok_per_sec": 24.42,
+      "repetition_score_percent": 36.67,
+      "distinct_1": 0.5938,
+      "distinct_2": 0.6129,
+      "distinct_3": 0.6333,
+      "repeat_rate_2": 0.3871,
+      "repeat_rate_3": 0.3667,
+      "longest_repeated_phrase": "the lumix prism lamp engineered with aerospace grade anodized aluminum and customizable biometric",
+      "longest_repeated_phrase_len": 13,
+      "top_repeated_ngrams": [
+        [
+          "the lumix prism",
+          2
+        ],
+        [
+          "lumix prism lamp",
+          2
+        ],
+        [
+          "prism lamp engineered",
+          2
+        ],
+        [
+          "lamp engineered with",
+          2
+        ],
+        [
+          "engineered with aerospace",
+          2
+        ]
+      ],
+      "perplexity": 1.31,
+      "loss": 0.2704
+    },
+    {
+      "category": "Product Description",
+      "prompt": "Introducing the Lumix Prism Lamp: engineered with aerospace-grade anodized aluminum and customizable biometric circadian lighting rhythms for modern workspaces.",
+      "strategy": "Top-k Sampling",
+      "params": {
+        "strategy_name": "Top-k Sampling",
+        "strategy": "Top-k Sampling",
+        "max_new_tokens": 50,
+        "repetition_penalty": 1.0,
+        "random_seed": 42,
+        "num_beams": 5,
+        "no_repeat_ngram_size": 0,
+        "early_stopping": true,
+        "temperature": 0.8,
+        "top_k": 50,
+        "top_p": 0.9
+      },
+      "continuation": " The Lumix Prism is the largest continuously operating lamp in the industry, and has been designed to help you maximize your performance. The Prism makes use of anodized aluminum and customizable biometric circadian lighting rhythms, ensuring that your time has an uninterrupted uninterrupted",
+      "tokens_generated": 50,
+      "generation_time_sec": 1.2705,
+      "tok_per_sec": 39.36,
+      "repetition_score_percent": 0.0,
+      "distinct_1": 0.814,
+      "distinct_2": 1.0,
+      "distinct_3": 1.0,
+      "repeat_rate_2": 0.0,
+      "repeat_rate_3": 0.0,
+      "longest_repeated_phrase": "",
+      "longest_repeated_phrase_len": 0,
+      "top_repeated_ngrams": [],
+      "perplexity": 8.32,
+      "loss": 2.1183
+    },
+    {
+      "category": "Product Description",
+      "prompt": "Introducing the Lumix Prism Lamp: engineered with aerospace-grade anodized aluminum and customizable biometric circadian lighting rhythms for modern workspaces.",
+      "strategy": "Nucleus (Top-p) Sampling",
+      "params": {
+        "strategy_name": "Nucleus (Top-p) Sampling",
+        "strategy": "Nucleus (Top-p) Sampling",
+        "max_new_tokens": 50,
+        "repetition_penalty": 1.0,
+        "random_seed": 42,
+        "num_beams": 5,
+        "no_repeat_ngram_size": 0,
+        "early_stopping": true,
+        "temperature": 0.8,
+        "top_k": 0,
+        "top_p": 0.9
+      },
+      "continuation": " The custom-built device can be adjusted for specific lighting, including the low-pass filter, while providing an incredible performance.\n\nDual AC power for an instant power supply\n\nThe Lumix Prism Lamp has a high capacity of 6,500",
+      "tokens_generated": 50,
+      "generation_time_sec": 1.5656,
+      "tok_per_sec": 31.94,
+      "repetition_score_percent": 0.0,
+      "distinct_1": 0.8718,
+      "distinct_2": 1.0,
+      "distinct_3": 1.0,
+      "repeat_rate_2": 0.0,
+      "repeat_rate_3": 0.0,
+      "longest_repeated_phrase": "",
+      "longest_repeated_phrase_len": 0,
+      "top_repeated_ngrams": [],
+      "perplexity": 18.1,
+      "loss": 2.8957
+    },
+    {
+      "category": "Article Intro",
+      "prompt": "The twilight bathypelagic zone remains one of Earth's least understood biomes. Autonomous submersible probes have revealed bioluminescent ecosystems thriving under immense hydrostatic pressure.",
+      "strategy": "Greedy",
+      "params": {
+        "strategy_name": "Greedy",
+        "strategy": "Greedy",
+        "max_new_tokens": 50,
+        "repetition_penalty": 1.0,
+        "random_seed": 42,
+        "num_beams": 5,
+        "no_repeat_ngram_size": 0,
+        "early_stopping": true,
+        "temperature": 0.8,
+        "top_k": 50,
+        "top_p": 0.9
+      },
+      "continuation": "\n\nThe discovery of the bioluminescent zone, which is thought to be the first of its kind, is the latest in a series of discoveries that have been made by scientists at the University of California, Berkeley.\n\nThe discovery",
+      "tokens_generated": 50,
+      "generation_time_sec": 1.0992,
+      "tok_per_sec": 45.49,
+      "repetition_score_percent": 0.0,
+      "distinct_1": 0.7368,
+      "distinct_2": 0.973,
+      "distinct_3": 1.0,
+      "repeat_rate_2": 0.027,
+      "repeat_rate_3": 0.0,
+      "longest_repeated_phrase": "the discovery",
+      "longest_repeated_phrase_len": 2,
+      "top_repeated_ngrams": [],
+      "perplexity": 3.4,
+      "loss": 1.2232
+    },
+    {
+      "category": "Article Intro",
+      "prompt": "The twilight bathypelagic zone remains one of Earth's least understood biomes. Autonomous submersible probes have revealed bioluminescent ecosystems thriving under immense hydrostatic pressure.",
+      "strategy": "Beam Search",
+      "params": {
+        "strategy_name": "Beam Search",
+        "strategy": "Beam Search",
+        "max_new_tokens": 50,
+        "repetition_penalty": 1.0,
+        "random_seed": 42,
+        "num_beams": 5,
+        "no_repeat_ngram_size": 0,
+        "early_stopping": true,
+        "temperature": 0.8,
+        "top_k": 50,
+        "top_p": 0.9
+      },
+      "continuation": "\n\n\"This is the first time that we have found evidence of a biosphere on Mars, and it is the first time that we have found evidence of a biosphere on Earth,\" said lead author of a paper published in Nature Geoscience",
+      "tokens_generated": 50,
+      "generation_time_sec": 2.0975,
+      "tok_per_sec": 23.84,
+      "repetition_score_percent": 28.21,
+      "distinct_1": 0.6341,
+      "distinct_2": 0.675,
+      "distinct_3": 0.7179,
+      "repeat_rate_2": 0.325,
+      "repeat_rate_3": 0.2821,
+      "longest_repeated_phrase": "is the first time that we have found evidence of a biosphere on",
+      "longest_repeated_phrase_len": 13,
+      "top_repeated_ngrams": [
+        [
+          "is the first",
+          2
+        ],
+        [
+          "the first time",
+          2
+        ],
+        [
+          "first time that",
+          2
+        ],
+        [
+          "time that we",
+          2
+        ],
+        [
+          "that we have",
+          2
+        ]
+      ],
+      "perplexity": 3.4,
+      "loss": 1.2233
+    },
+    {
+      "category": "Article Intro",
+      "prompt": "The twilight bathypelagic zone remains one of Earth's least understood biomes. Autonomous submersible probes have revealed bioluminescent ecosystems thriving under immense hydrostatic pressure.",
+      "strategy": "Top-k Sampling",
+      "params": {
+        "strategy_name": "Top-k Sampling",
+        "strategy": "Top-k Sampling",
+        "max_new_tokens": 50,
+        "repetition_penalty": 1.0,
+        "random_seed": 42,
+        "num_beams": 5,
+        "no_repeat_ngram_size": 0,
+        "early_stopping": true,
+        "temperature": 0.8,
+        "top_k": 50,
+        "top_p": 0.9
+      },
+      "continuation": " The study was conducted aboard NASA's Deep Space Network (DSN) and a new type of mission called the Deep Space Reconnaissance Imager (DSRI) is launched into the system on September 25.\n\nThis means the Deep Space Science Laboratory",
+      "tokens_generated": 50,
+      "generation_time_sec": 1.2588,
+      "tok_per_sec": 39.72,
+      "repetition_score_percent": 2.7,
+      "distinct_1": 0.8205,
+      "distinct_2": 0.9211,
+      "distinct_3": 0.973,
+      "repeat_rate_2": 0.0789,
+      "repeat_rate_3": 0.027,
+      "longest_repeated_phrase": "the deep space",
+      "longest_repeated_phrase_len": 3,
+      "top_repeated_ngrams": [
+        [
+          "the deep space",
+          2
+        ]
+      ],
+      "perplexity": 7.85,
+      "loss": 2.0602
+    },
+    {
+      "category": "Article Intro",
+      "prompt": "The twilight bathypelagic zone remains one of Earth's least understood biomes. Autonomous submersible probes have revealed bioluminescent ecosystems thriving under immense hydrostatic pressure.",
+      "strategy": "Nucleus (Top-p) Sampling",
+      "params": {
+        "strategy_name": "Nucleus (Top-p) Sampling",
+        "strategy": "Nucleus (Top-p) Sampling",
+        "max_new_tokens": 50,
+        "repetition_penalty": 1.0,
+        "random_seed": 42,
+        "num_beams": 5,
+        "no_repeat_ngram_size": 0,
+        "early_stopping": true,
+        "temperature": 0.8,
+        "top_k": 0,
+        "top_p": 0.9
+      },
+      "continuation": " The hot, humid ocean at the base of the crater, which is one of the deepest in the world, has been found to be among the most diverse and diverse in the world.\n\nIn the late 1990s, the group of researchers led",
+      "tokens_generated": 50,
+      "generation_time_sec": 1.6241,
+      "tok_per_sec": 30.79,
+      "repetition_score_percent": 2.5,
+      "distinct_1": 0.6667,
+      "distinct_2": 0.9024,
+      "distinct_3": 0.975,
+      "repeat_rate_2": 0.0976,
+      "repeat_rate_3": 0.025,
+      "longest_repeated_phrase": "in the world",
+      "longest_repeated_phrase_len": 3,
+      "top_repeated_ngrams": [
+        [
+          "in the world",
+          2
+        ]
+      ],
+      "perplexity": 7.42,
+      "loss": 2.0038
+    },
+    {
+      "category": "Factual Question",
+      "prompt": "The capital of France is",
+      "strategy": "Greedy",
+      "params": {
+        "strategy_name": "Greedy",
+        "strategy": "Greedy",
+        "max_new_tokens": 50,
+        "repetition_penalty": 1.0,
+        "random_seed": 42,
+        "num_beams": 5,
+        "no_repeat_ngram_size": 0,
+        "early_stopping": true,
+        "temperature": 0.8,
+        "top_k": 50,
+        "top_p": 0.9
+      },
+      "continuation": " the capital of the French Republic, and the capital of the French Republic is the capital of the French Republic.\n\nThe French Republic is the capital of the French Republic.\n\nThe French Republic is the capital of the French Republic.\n\n",
+      "tokens_generated": 50,
+      "generation_time_sec": 1.1841,
+      "tok_per_sec": 42.23,
+      "repetition_score_percent": 68.42,
+      "distinct_1": 0.175,
+      "distinct_2": 0.2564,
+      "distinct_3": 0.3158,
+      "repeat_rate_2": 0.7436,
+      "repeat_rate_3": 0.6842,
+      "longest_repeated_phrase": "the french republic is the capital of the french republic the french republic is the capital of the french republic",
+      "longest_repeated_phrase_len": 20,
+      "top_repeated_ngrams": [
+        [
+          "the french republic",
+          7
+        ],
+        [
+          "the capital of",
+          5
+        ],
+        [
+          "capital of the",
+          5
+        ],
+        [
+          "of the french",
+          5
+        ],
+        [
+          "french republic is",
+          3
+        ]
+      ],
+      "perplexity": 2.44,
+      "loss": 0.8933
+    },
+    {
+      "category": "Factual Question",
+      "prompt": "The capital of France is",
+      "strategy": "Beam Search",
+      "params": {
+        "strategy_name": "Beam Search",
+        "strategy": "Beam Search",
+        "max_new_tokens": 50,
+        "repetition_penalty": 1.0,
+        "random_seed": 42,
+        "num_beams": 5,
+        "no_repeat_ngram_size": 0,
+        "early_stopping": true,
+        "temperature": 0.8,
+        "top_k": 50,
+        "top_p": 0.9
+      },
+      "continuation": " the capital of France. It is the capital of France. It is the capital of France. It is the capital of France. It is the capital of France. It is the capital of France. It is the capital of France. It is the",
+      "tokens_generated": 50,
+      "generation_time_sec": 1.7811,
+      "tok_per_sec": 28.07,
+      "repetition_score_percent": 85.37,
+      "distinct_1": 0.1395,
+      "distinct_2": 0.1429,
+      "distinct_3": 0.1463,
+      "repeat_rate_2": 0.8571,
+      "repeat_rate_3": 0.8537,
+      "longest_repeated_phrase": "the capital of france it is the capital of france it is the capital of france it is the capital of",
+      "longest_repeated_phrase_len": 21,
+      "top_repeated_ngrams": [
+        [
+          "the capital of",
+          7
+        ],
+        [
+          "capital of france",
+          7
+        ],
+        [
+          "of france it",
+          7
+        ],
+        [
+          "france it is",
+          7
+        ],
+        [
+          "it is the",
+          7
+        ]
+      ],
+      "perplexity": 1.46,
+      "loss": 0.3781
+    },
+    {
+      "category": "Factual Question",
+      "prompt": "The capital of France is",
+      "strategy": "Top-k Sampling",
+      "params": {
+        "strategy_name": "Top-k Sampling",
+        "strategy": "Top-k Sampling",
+        "max_new_tokens": 50,
+        "repetition_penalty": 1.0,
+        "random_seed": 42,
+        "num_beams": 5,
+        "no_repeat_ngram_size": 0,
+        "early_stopping": true,
+        "temperature": 0.8,
+        "top_k": 50,
+        "top_p": 0.9
+      },
+      "continuation": " Paris and the capital is Paris itself.\n\nThe French are the only minority in Europe to have a socialist government.\n\nBut what happens when everyone is running a communist government?\n\nIn other words, what happens when a single government is",
+      "tokens_generated": 50,
+      "generation_time_sec": 1.1435,
+      "tok_per_sec": 43.73,
+      "repetition_score_percent": 2.63,
+      "distinct_1": 0.675,
+      "distinct_2": 0.9487,
+      "distinct_3": 0.9737,
+      "repeat_rate_2": 0.0513,
+      "repeat_rate_3": 0.0263,
+      "longest_repeated_phrase": "what happens when",
+      "longest_repeated_phrase_len": 3,
+      "top_repeated_ngrams": [
+        [
+          "what happens when",
+          2
+        ]
+      ],
+      "perplexity": 9.43,
+      "loss": 2.2441
+    },
+    {
+      "category": "Factual Question",
+      "prompt": "The capital of France is",
+      "strategy": "Nucleus (Top-p) Sampling",
+      "params": {
+        "strategy_name": "Nucleus (Top-p) Sampling",
+        "strategy": "Nucleus (Top-p) Sampling",
+        "max_new_tokens": 50,
+        "repetition_penalty": 1.0,
+        "random_seed": 42,
+        "num_beams": 5,
+        "no_repeat_ngram_size": 0,
+        "early_stopping": true,
+        "temperature": 0.8,
+        "top_k": 0,
+        "top_p": 0.9
+      },
+      "continuation": " Paris and the capital is Paris.\n\nThe capital is the city of Paris and the capital is Paris. The capital is the city of St. Thomas and the capital is St. Peter and the capital is St. Peter and the capital is St",
+      "tokens_generated": 50,
+      "generation_time_sec": 1.4802,
+      "tok_per_sec": 33.78,
+      "repetition_score_percent": 53.66,
+      "distinct_1": 0.2326,
+      "distinct_2": 0.381,
+      "distinct_3": 0.4634,
+      "repeat_rate_2": 0.619,
+      "repeat_rate_3": 0.5366,
+      "longest_repeated_phrase": "paris and the capital is paris the capital is the city of",
+      "longest_repeated_phrase_len": 12,
+      "top_repeated_ngrams": [
+        [
+          "the capital is",
+          7
+        ],
+        [
+          "and the capital",
+          5
+        ],
+        [
+          "capital is st",
+          3
+        ],
+        [
+          "paris and the",
+          2
+        ],
+        [
+          "capital is paris",
+          2
+        ]
+      ],
+      "perplexity": 3.06,
+      "loss": 1.1175
+    },
+    {
+      "category": "Short Prompt",
+      "prompt": "The future of artificial intelligence is",
+      "strategy": "Greedy",
+      "params": {
+        "strategy_name": "Greedy",
+        "strategy": "Greedy",
+        "max_new_tokens": 50,
+        "repetition_penalty": 1.0,
+        "random_seed": 42,
+        "num_beams": 5,
+        "no_repeat_ngram_size": 0,
+        "early_stopping": true,
+        "temperature": 0.8,
+        "top_k": 50,
+        "top_p": 0.9
+      },
+      "continuation": " uncertain.\n\n\"We're not sure what the future will look like,\" said Dr. Michael S. Schoenfeld, a professor of computer science at the University of California, Berkeley. \"But we're not sure what the future will look",
+      "tokens_generated": 50,
+      "generation_time_sec": 1.0278,
+      "tok_per_sec": 48.65,
+      "repetition_score_percent": 20.0,
+      "distinct_1": 0.7027,
+      "distinct_2": 0.7778,
+      "distinct_3": 0.8,
+      "repeat_rate_2": 0.2222,
+      "repeat_rate_3": 0.2,
+      "longest_repeated_phrase": "we re not sure what the future will look",
+      "longest_repeated_phrase_len": 9,
+      "top_repeated_ngrams": [
+        [
+          "we re not",
+          2
+        ],
+        [
+          "re not sure",
+          2
+        ],
+        [
+          "not sure what",
+          2
+        ],
+        [
+          "sure what the",
+          2
+        ],
+        [
+          "what the future",
+          2
+        ]
+      ],
+      "perplexity": 3.8,
+      "loss": 1.3345
+    },
+    {
+      "category": "Short Prompt",
+      "prompt": "The future of artificial intelligence is",
+      "strategy": "Beam Search",
+      "params": {
+        "strategy_name": "Beam Search",
+        "strategy": "Beam Search",
+        "max_new_tokens": 50,
+        "repetition_penalty": 1.0,
+        "random_seed": 42,
+        "num_beams": 5,
+        "no_repeat_ngram_size": 0,
+        "early_stopping": true,
+        "temperature": 0.8,
+        "top_k": 50,
+        "top_p": 0.9
+      },
+      "continuation": " in the hands of the next generation of scientists and engineers.\n\nThe future of artificial intelligence is in the hands of the next generation of scientists and engineers.\n\nThe future of artificial intelligence is in the hands of the next generation of scientists and",
+      "tokens_generated": 50,
+      "generation_time_sec": 1.7689,
+      "tok_per_sec": 28.27,
+      "repetition_score_percent": 59.52,
+      "distinct_1": 0.2955,
+      "distinct_2": 0.3953,
+      "distinct_3": 0.4048,
+      "repeat_rate_2": 0.6047,
+      "repeat_rate_3": 0.5952,
+      "longest_repeated_phrase": "in the hands of the next generation of scientists and engineers the future of artificial intelligence is in the hands of the",
+      "longest_repeated_phrase_len": 22,
+      "top_repeated_ngrams": [
+        [
+          "in the hands",
+          3
+        ],
+        [
+          "the hands of",
+          3
+        ],
+        [
+          "hands of the",
+          3
+        ],
+        [
+          "of the next",
+          3
+        ],
+        [
+          "the next generation",
+          3
+        ]
+      ],
+      "perplexity": 1.81,
+      "loss": 0.5944
+    },
+    {
+      "category": "Short Prompt",
+      "prompt": "The future of artificial intelligence is",
+      "strategy": "Top-k Sampling",
+      "params": {
+        "strategy_name": "Top-k Sampling",
+        "strategy": "Top-k Sampling",
+        "max_new_tokens": 50,
+        "repetition_penalty": 1.0,
+        "random_seed": 42,
+        "num_beams": 5,
+        "no_repeat_ngram_size": 0,
+        "early_stopping": true,
+        "temperature": 0.8,
+        "top_k": 50,
+        "top_p": 0.9
+      },
+      "continuation": " uncertain and could be even more uncertain than the future of science.\n\nFor example, we can't predict if a person will be able to solve an academic problem in time or in space or in time and space only. But we can predict if",
+      "tokens_generated": 50,
+      "generation_time_sec": 1.1665,
+      "tok_per_sec": 42.86,
+      "repetition_score_percent": 0.0,
+      "distinct_1": 0.7333,
+      "distinct_2": 0.9091,
+      "distinct_3": 1.0,
+      "repeat_rate_2": 0.0909,
+      "repeat_rate_3": 0.0,
+      "longest_repeated_phrase": "or in",
+      "longest_repeated_phrase_len": 2,
+      "top_repeated_ngrams": [],
+      "perplexity": 7.17,
+      "loss": 1.9703
+    },
+    {
+      "category": "Short Prompt",
+      "prompt": "The future of artificial intelligence is",
+      "strategy": "Nucleus (Top-p) Sampling",
+      "params": {
+        "strategy_name": "Nucleus (Top-p) Sampling",
+        "strategy": "Nucleus (Top-p) Sampling",
+        "max_new_tokens": 50,
+        "repetition_penalty": 1.0,
+        "random_seed": 42,
+        "num_beams": 5,
+        "no_repeat_ngram_size": 0,
+        "early_stopping": true,
+        "temperature": 0.8,
+        "top_k": 0,
+        "top_p": 0.9
+      },
+      "continuation": " uncertain and could be even more uncertain than the future of science.\n\nFor example, we can't predict if a person will be able to solve an academic problem in time or in space or in time and space only. But we can predict if",
+      "tokens_generated": 50,
+      "generation_time_sec": 1.4971,
+      "tok_per_sec": 33.4,
+      "repetition_score_percent": 0.0,
+      "distinct_1": 0.7333,
+      "distinct_2": 0.9091,
+      "distinct_3": 1.0,
+      "repeat_rate_2": 0.0909,
+      "repeat_rate_3": 0.0,
+      "longest_repeated_phrase": "or in",
+      "longest_repeated_phrase_len": 2,
+      "top_repeated_ngrams": [],
+      "perplexity": 7.17,
+      "loss": 1.9703
+    }
+  ]
+}

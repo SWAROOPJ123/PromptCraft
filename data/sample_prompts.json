@@ -1,0 +1,42 @@
+[
+  {
+    "category": "Story Starters",
+    "title": "The Abandoned Observatory",
+    "prompt": "Deep in the misty mountains of Eldoria, an ancient observatory slowly rotated its brass telescope toward an uncharted constellation that had appeared overnight."
+  },
+  {
+    "category": "Story Starters",
+    "title": "Clockwork Detective",
+    "prompt": "Detective Vane adjusted his monocle and inspected the locked vault. There was no sign of forced entry, only the faint smell of ozone and a single brass gear on the marble floor."
+  },
+  {
+    "category": "Story Starters",
+    "title": "The Last Archivist",
+    "prompt": "In the subterranean library beneath Neo-Tokyo, the last human archivist brushed dust off a paper codex while robotic sentries paced overhead."
+  },
+  {
+    "category": "Product Descriptions",
+    "title": "Lumix Ambient Lamp",
+    "prompt": "Introducing the Lumix Prism Lamp: engineered with aerospace-grade anodized aluminum and customizable biometric circadian lighting rhythms for modern workspaces."
+  },
+  {
+    "category": "Product Descriptions",
+    "title": "AeroFlow Ergonomic Chair",
+    "prompt": "The AeroFlow Pro Chair combines active lumbar kinetic support with breathable recycled carbon weave fabric, designed to eliminate postural fatigue during long research sessions."
+  },
+  {
+    "category": "Article Intros",
+    "title": "The Future of Quantum Computing",
+    "prompt": "Quantum supremacy is no longer merely theoretical. Recent breakthroughs in topological qubits suggest that practical fault-tolerant computation is closer than previously estimated."
+  },
+  {
+    "category": "Article Intros",
+    "title": "Deep Sea Biodiversity",
+    "prompt": "The twilight bathypelagic zone remains one of Earth's least understood biomes. Autonomous submersible probes have revealed bioluminescent ecosystems thriving under immense hydrostatic pressure."
+  },
+  {
+    "category": "Repetition Benchmark (Loop Stress Test)",
+    "title": "Repetition Loop Inducer",
+    "prompt": "The cat sat on the mat. The cat sat on the mat. The cat sat on the"
+  }
+]
